@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- bidak batu (abu) -->
+    <path
+        android:fillColor="#c9ced6"
+        android:pathData="M38,38 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#eef1f5"
+        android:pathData="M34,34 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- bidak bata (merah) -->
+    <path
+        android:fillColor="#c1442e"
+        android:pathData="M58,62 h24 v16 h-24 z" />
+    <path
+        android:fillColor="#e06a4d"
+        android:pathData="M58,62 h24 v5 h-24 z" />
+</vector>
